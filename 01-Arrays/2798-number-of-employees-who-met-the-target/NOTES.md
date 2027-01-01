@@ -13,8 +13,8 @@ Example: `hours = [0,1,2,3,4]`, `target = 2` → 2, 3 and 4 qualify → 3.
 
 ## Complexity
 
-- **Time: O(n)**, because each employee is compared with the target once.
-- **Space: O(1)**, because only a counter.
+- **Time: O(n)**: Each employee is compared with the target once.
+- **Space: O(1)**: Only a counter.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

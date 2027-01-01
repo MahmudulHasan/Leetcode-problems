@@ -14,8 +14,8 @@ Example: `[2,1,3,5,6]`, k=2, multiplier=2 → `[2,2,3,5,6]` → `[4,2,3,5,6]`.
 
 ## Complexity
 
-- **Time: O(k × n)**, because each of the k operations scans all n numbers to find the smallest.
-- **Space: O(1)**, because the input array is updated in place.
+- **Time: O(k × n)**: Each of the k operations scans all n numbers to find the smallest.
+- **Space: O(1)**: The input array is updated in place.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

@@ -14,8 +14,8 @@ Example: `"hello"` (104,101,108,108,111) → 3 + 7 + 0 + 3 = 13.
 
 ## Complexity
 
-- **Time: O(n)**, because one step for each of the n−1 neighbouring pairs.
-- **Space: O(1)**, because only a running sum.
+- **Time: O(n)**: One step for each of the n−1 neighbouring pairs.
+- **Space: O(1)**: Only a running sum.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

@@ -12,8 +12,8 @@ Turn three price columns (`store1`, `store2`, `store3`) into rows of `(product_i
 
 ## Complexity
 
-- **Time: O(n log n)**, because the table is scanned three times (3n), then `UNION` sorts or hashes the rows to remove duplicates.
-- **Space: O(n)**, because up to 3n result rows are held while duplicates are removed.
+- **Time: O(n log n)**: The table is scanned three times (3n), then `UNION` sorts or hashes the rows to remove duplicates.
+- **Space: O(n)**: Up to 3n result rows are held while duplicates are removed.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

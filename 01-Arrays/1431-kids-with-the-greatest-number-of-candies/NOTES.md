@@ -14,8 +14,8 @@ Example: `candies = [2,3,5]`, `extra = 2`. Max is 5. Totals are 4, 5, 7 → `[fa
 
 ## Complexity
 
-- **Time: O(n)**, because one pass finds the maximum and a second pass checks each kid; n + n is still O(n).
-- **Space: O(n)**, because the answer array holds one boolean per kid.
+- **Time: O(n)**: One pass finds the maximum and a second pass checks each kid; n + n is still O(n).
+- **Space: O(n)**: The answer array holds one boolean per kid.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

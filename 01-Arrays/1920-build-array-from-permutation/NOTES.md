@@ -13,8 +13,8 @@ Example: `[0,2,1,5,3,4]`. For i=1: `nums[1]=2`, `nums[2]=1`, so `ans[1]=1`. Full
 
 ## Complexity
 
-- **Time: O(n)**, because one step per index, and each step does two array reads.
-- **Space: O(n)**, because `ans` is a second array of the same length.
+- **Time: O(n)**: One step per index, and each step does two array reads.
+- **Space: O(n)**: `ans` is a second array of the same length.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

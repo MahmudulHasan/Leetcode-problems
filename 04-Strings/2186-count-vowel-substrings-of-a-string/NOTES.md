@@ -15,8 +15,8 @@ Example: `"aeiouu"` → `"aeiou"` and `"aeiouu"` → 2.
 
 ## Complexity
 
-- **Time: O(n²)**, because from each starting vowel the inner loop may run to the end of the word.
-- **Space: O(1)**, because the set never holds more than 5 letters.
+- **Time: O(n²)**: From each starting vowel the inner loop may run to the end of the word.
+- **Space: O(1)**: The set never holds more than 5 letters.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

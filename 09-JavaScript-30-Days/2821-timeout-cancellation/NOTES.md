@@ -12,8 +12,8 @@ Run a function after `t` milliseconds, and give the caller a way to cancel it be
 
 ## Complexity
 
-- **Time: O(1)**, because setting and clearing a timer are single operations (the work inside `fn` is not counted).
-- **Space: O(k)**, because the k arguments are kept until the timer fires or is cancelled.
+- **Time: O(1)**: Setting and clearing a timer are single operations (the work inside `fn` is not counted).
+- **Space: O(k)**: The k arguments are kept until the timer fires or is cancelled.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

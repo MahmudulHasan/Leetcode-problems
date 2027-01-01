@@ -13,8 +13,8 @@ Example: `[1,1,0,1,1,1]` → streaks of 2 and 3 → answer 3.
 
 ## Complexity
 
-- **Time: O(n)**, because a single pass over the array.
-- **Space: O(1)**, because two counters, `count` and `max`.
+- **Time: O(n)**: A single pass over the array.
+- **Space: O(1)**: Two counters, `count` and `max`.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

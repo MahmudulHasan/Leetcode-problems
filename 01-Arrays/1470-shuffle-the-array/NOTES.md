@@ -14,8 +14,8 @@ Example: `[2,5,1,3,4,7]`, n=3 → pairs (2,3), (5,4), (1,7) → `[2,3,5,4,1,7]`.
 
 ## Complexity
 
-- **Time: O(n)**, because the loop runs n times and pushes two items each time, 2n steps in total.
-- **Space: O(n)**, because the new array holds all 2n numbers.
+- **Time: O(n)**: The loop runs n times and pushes two items each time, 2n steps in total.
+- **Space: O(n)**: The new array holds all 2n numbers.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

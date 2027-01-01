@@ -14,8 +14,8 @@ Example: `expect(5).toBe(5)` → true. `expect(5).notToBe(5)` → throws `"Equal
 
 ## Complexity
 
-- **Time: O(1)**, because one comparison.
-- **Space: O(1)**, because only `val` is remembered.
+- **Time: O(1)**: One comparison.
+- **Space: O(1)**: Only `val` is remembered.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

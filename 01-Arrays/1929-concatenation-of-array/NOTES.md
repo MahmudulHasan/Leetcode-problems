@@ -13,8 +13,8 @@ Example: `[1,2,1]` → `[1,2,1,1,2,1]`.
 
 ## Complexity
 
-- **Time: O(n)**, because one loop over n items, writing two values each time.
-- **Space: O(n)**, because the result has 2n items.
+- **Time: O(n)**: One loop over n items, writing two values each time.
+- **Space: O(n)**: The result has 2n items.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

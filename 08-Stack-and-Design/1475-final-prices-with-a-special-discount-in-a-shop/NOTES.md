@@ -16,8 +16,8 @@ Example: `[8,4,6,2,3]` → `[4,2,4,2,3]`.
 
 ## Complexity
 
-- **Time: O(n²)**, because for each item the inner loop may scan all later items.
-- **Space: O(n)**, because `finalArr` holds one price per item.
+- **Time: O(n²)**: For each item the inner loop may scan all later items.
+- **Space: O(n)**: `finalArr` holds one price per item.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

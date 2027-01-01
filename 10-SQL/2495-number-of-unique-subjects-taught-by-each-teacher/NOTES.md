@@ -11,8 +11,8 @@ Count the different subjects per teacher. The same subject taught in several dep
 
 ## Complexity
 
-- **Time: O(n log n)**, because grouping by teacher and removing repeated subjects usually needs sorting.
-- **Space: O(n)**, because working memory for grouping.
+- **Time: O(n log n)**: Grouping by teacher and removing repeated subjects usually needs sorting.
+- **Space: O(n)**: Working memory for grouping.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

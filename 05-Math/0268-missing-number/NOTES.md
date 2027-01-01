@@ -14,8 +14,8 @@ Example: `[3,0,1]` → sorted `[0,1,3]` → at i=2 the value is 3 → answer 2.
 
 ## Complexity
 
-- **Time: O(n log n)**, because sorting dominates; the search afterwards is only O(n).
-- **Space: O(1)**, because no new array is made (the sort may use some internal memory).
+- **Time: O(n log n)**: Sorting dominates; the search afterwards is only O(n).
+- **Space: O(1)**: No new array is made (the sort may use some internal memory).
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

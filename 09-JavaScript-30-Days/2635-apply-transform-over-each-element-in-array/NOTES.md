@@ -14,8 +14,8 @@ Example: `[1,2,3]` with `n => n + 1` → `[2,3,4]`.
 
 ## Complexity
 
-- **Time: O(n)**, because `fn` is called once per element.
-- **Space: O(n)**, because the new array is as long as the input.
+- **Time: O(n)**: `fn` is called once per element.
+- **Space: O(n)**: The new array is as long as the input.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

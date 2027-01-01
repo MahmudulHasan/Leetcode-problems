@@ -10,8 +10,8 @@ A function that returns another function.
 
 ## Complexity
 
-- **Time: O(1)**, because it just returns a fixed string.
-- **Space: O(1)**, because nothing grows with the input.
+- **Time: O(1)**: It just returns a fixed string.
+- **Space: O(1)**: Nothing grows with the input.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

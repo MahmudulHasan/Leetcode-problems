@@ -20,8 +20,8 @@ Example: `argumentsLength(1, 2, 3)` → 3.
 
 ## Complexity
 
-- **Time: O(n)**, because collecting n arguments takes n steps; reading `length` is instant.
-- **Space: O(n)**, because the `args` array holds all n arguments.
+- **Time: O(n)**: Collecting n arguments takes n steps; reading `length` is instant.
+- **Space: O(n)**: The `args` array holds all n arguments.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

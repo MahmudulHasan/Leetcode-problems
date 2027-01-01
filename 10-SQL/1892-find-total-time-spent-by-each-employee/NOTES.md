@@ -20,8 +20,8 @@ GROUP BY event_day, emp_id;
 
 ## Complexity
 
-- **Time: O(n log n)**, because the n rows are grouped, usually by sorting; with a suitable index it can be O(n).
-- **Space: O(n)**, because working memory for grouping.
+- **Time: O(n log n)**: The n rows are grouped, usually by sorting; with a suitable index it can be O(n).
+- **Space: O(n)**: Working memory for grouping.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

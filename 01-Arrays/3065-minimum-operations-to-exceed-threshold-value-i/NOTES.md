@@ -14,8 +14,8 @@ Example: `[2,11,10,1,3]`, `k = 10` → 2, 1 and 3 are below 10 → 3.
 
 ## Complexity
 
-- **Time: O(n)**, because each number is compared with k once.
-- **Space: O(1)**, because only a counter.
+- **Time: O(n)**: Each number is compared with k once.
+- **Space: O(1)**: Only a counter.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

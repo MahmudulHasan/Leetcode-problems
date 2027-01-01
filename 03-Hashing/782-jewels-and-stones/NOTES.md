@@ -13,8 +13,8 @@ Example: `jewels="aA"`, `stones="aAAbbbb"` → 3.
 
 ## Complexity
 
-- **Time: O(J × S²)**, because for each of J jewels the inner loop runs S times, and each time its condition rebuilds an array of S stones.
-- **Space: O(J + S)**, because the temporary arrays made by `split` (the old ones are discarded).
+- **Time: O(J × S²)**: For each of J jewels the inner loop runs S times, and each time its condition rebuilds an array of S stones.
+- **Space: O(J + S)**: The temporary arrays made by `split` (the old ones are discarded).
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

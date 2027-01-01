@@ -17,8 +17,8 @@ Example: `"MCMXCIV"` → M 1000 + CM 900 + XC 90 + IV 4 = 1994.
 
 ## Complexity
 
-- **Time: O(n)**, because each symbol is visited once and the table lookup is constant.
-- **Space: O(n)**, because `split` makes an array of n characters.
+- **Time: O(n)**: Each symbol is visited once and the table lookup is constant.
+- **Space: O(n)**: `split` makes an array of n characters.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

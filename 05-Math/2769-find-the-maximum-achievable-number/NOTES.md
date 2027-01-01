@@ -12,8 +12,8 @@ Example: `num=4`, `t=1` → 6.
 
 ## Complexity
 
-- **Time: O(1)**, because one calculation.
-- **Space: O(1)**, because nothing is stored.
+- **Time: O(1)**: One calculation.
+- **Space: O(1)**: Nothing is stored.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

@@ -13,8 +13,8 @@ Example: `5` → 10. `6` → 6.
 
 ## Complexity
 
-- **Time: O(1)**, because one remainder check and at most one multiplication.
-- **Space: O(1)**, because nothing grows with n.
+- **Time: O(1)**: One remainder check and at most one multiplication.
+- **Space: O(1)**: Nothing grows with n.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

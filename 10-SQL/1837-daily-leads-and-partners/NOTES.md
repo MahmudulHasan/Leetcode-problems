@@ -12,8 +12,8 @@ For each date and car make, count the different leads and the different partners
 
 ## Complexity
 
-- **Time: O(n log n)**, because rows are grouped and duplicates removed, which databases usually do by sorting or hashing (hashing can be near O(n)).
-- **Space: O(n)**, because the database may hold all rows while grouping.
+- **Time: O(n log n)**: Rows are grouped and duplicates removed, which databases usually do by sorting or hashing (hashing can be near O(n)).
+- **Space: O(n)**: The database may hold all rows while grouping.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

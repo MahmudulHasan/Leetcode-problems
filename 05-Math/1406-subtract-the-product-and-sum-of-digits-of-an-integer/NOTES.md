@@ -14,8 +14,8 @@ Example: `234` → 24 - 9 = 15.
 
 ## Complexity
 
-- **Time: O(d)**, because the d digits are multiplied once and added once.
-- **Space: O(d)**, because the digit arrays created by `split`.
+- **Time: O(d)**: The d digits are multiplied once and added once.
+- **Space: O(d)**: The digit arrays created by `split`.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

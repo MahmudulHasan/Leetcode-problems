@@ -16,8 +16,8 @@ Example: `"G()(al)"` → `"Goal"`.
 
 ## Complexity
 
-- **Time: O(n)**, because one pass; each check looks at no more than two characters.
-- **Space: O(n)**, because the output string.
+- **Time: O(n)**: One pass; each check looks at no more than two characters.
+- **Space: O(n)**: The output string.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

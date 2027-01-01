@@ -14,8 +14,8 @@ Example: `"anagram"` and `"nagaram"` both sort to `"aaagmnr"` → true.
 
 ## Complexity
 
-- **Time: O(n log n)**, because each string is split (n), sorted (n log n) and joined (n); sorting is the largest part.
-- **Space: O(n)**, because the character arrays and sorted strings grow with the input.
+- **Time: O(n log n)**: Each string is split (n), sorted (n log n) and joined (n); sorting is the largest part.
+- **Space: O(n)**: The character arrays and sorted strings grow with the input.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

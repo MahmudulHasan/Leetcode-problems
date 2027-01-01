@@ -11,8 +11,8 @@ Find email addresses that look valid.
 
 ## Complexity
 
-- **Time: O(n × L)**, because each of the n emails (length up to L) is scanned against the pattern.
-- **Space: O(1)**, because no extra data is kept apart from the result.
+- **Time: O(n × L)**: Each of the n emails (length up to L) is scanned against the pattern.
+- **Space: O(1)**: No extra data is kept apart from the result.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

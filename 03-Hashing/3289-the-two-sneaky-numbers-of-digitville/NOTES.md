@@ -13,8 +13,8 @@ Example: `[0,3,2,1,3,2]` → `[3,2]`.
 
 ## Complexity
 
-- **Time: O(n²)**, because every pair of positions is compared.
-- **Space: O(1)**, because the answer always holds exactly two numbers.
+- **Time: O(n²)**: Every pair of positions is compared.
+- **Space: O(1)**: The answer always holds exactly two numbers.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 

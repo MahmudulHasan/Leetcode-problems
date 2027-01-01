@@ -13,8 +13,8 @@ Example: `[0,10,20,30]` with `n => n > 10` → `[20,30]`.
 
 ## Complexity
 
-- **Time: O(n)**, because `fn` runs once per element.
-- **Space: O(n)**, because the result can hold all n elements.
+- **Time: O(n)**: `fn` runs once per element.
+- **Space: O(n)**: The result can hold all n elements.
 
 [What does Big-O mean?](../../COMPLEXITY.md)
 
