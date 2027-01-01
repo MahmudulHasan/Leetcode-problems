@@ -12,8 +12,10 @@ A tweet is invalid if it has more than 15 characters.
 
 ## Complexity
 
-- **Time:** **O(n)** over n rows: every row is checked, since a function on a column cannot use a normal index.
-- **Space:** **O(1)** extra, apart from the result.
+- **Time: O(n)**, because every one of the n rows is read and its length checked (treating tweet length as limited).
+- **Space: O(1)**, because rows are filtered one at a time, not counting the result.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

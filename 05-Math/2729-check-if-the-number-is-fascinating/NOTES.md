@@ -14,8 +14,10 @@ Example: `192` → `"192" + "384" + "576"` → sorted `123456789` → true.
 
 ## Complexity
 
-- **Time:** **O(1)** here: `n` is a 3-digit number, so the string has about 9 characters.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because n always has 3 digits, so the string has about 9 characters and the work is fixed.
+- **Space: O(1)**, because the strings have a fixed small size.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

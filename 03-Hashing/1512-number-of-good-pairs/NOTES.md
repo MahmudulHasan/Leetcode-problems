@@ -13,8 +13,10 @@ Example: `[1,2,3,1,1,3]` → three 1s give 3 pairs, two 3s give 1 pair → 4.
 
 ## Complexity
 
-- **Time:** **O(n²)**.
-- **Space:** **O(1)**.
+- **Time: O(n²)**, because every pair is compared, n(n−1)/2 pairs.
+- **Space: O(1)**, because only a counter.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

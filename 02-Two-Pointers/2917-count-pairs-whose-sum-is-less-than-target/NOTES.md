@@ -14,8 +14,10 @@ Example: `[-1,1,2,3,1]`, `target = 2` → 3 pairs.
 
 ## Complexity
 
-- **Time:** **O(n²)**: about n²/2 pairs.
-- **Space:** **O(1)**.
+- **Time: O(n²)**, because every pair is checked: (n−1) + (n−2) + ... + 1 = n(n−1)/2 pairs, which grows like n².
+- **Space: O(1)**, because only a counter.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

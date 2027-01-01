@@ -13,8 +13,10 @@ Example: `words=["leet","code"]`, `x="e"` → `[0,1]`.
 
 ## Complexity
 
-- **Time:** **O(S)**, where S is the total number of characters.
-- **Space:** **O(1)** extra, apart from the result.
+- **Time: O(S)**, because in the worst case every character of every word is checked.
+- **Space: O(1)**, because apart from the returned indexes, only loop variables.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

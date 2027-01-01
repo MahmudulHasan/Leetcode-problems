@@ -13,8 +13,10 @@ Example: `jewels="aA"`, `stones="aAAbbbb"` → 3.
 
 ## Complexity
 
-- **Time:** Worse than it looks: **O(J × S²)** for J jewels and S stones. `stones.split("")` sits in the loop condition, so a new array of all the stones is built on **every** inner step (the same happens with `jewels` in the outer loop).
-- **Space:** **O(S + J)** for the temporary arrays.
+- **Time: O(J × S²)**, because for each of J jewels the inner loop runs S times, and each time its condition rebuilds an array of S stones.
+- **Space: O(J + S)**, because the temporary arrays made by `split` (the old ones are discarded).
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

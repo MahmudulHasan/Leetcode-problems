@@ -17,8 +17,10 @@ Example: `"MCMXCIV"` → M 1000 + CM 900 + XC 90 + IV 4 = 1994.
 
 ## Complexity
 
-- **Time:** **O(n)**. (Roman numerals here are at most 15 characters.)
-- **Space:** **O(n)**, because `split` creates an array.
+- **Time: O(n)**, because each symbol is visited once and the table lookup is constant.
+- **Space: O(n)**, because `split` makes an array of n characters.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

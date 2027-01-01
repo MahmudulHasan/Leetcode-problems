@@ -14,8 +14,10 @@ Example: `allowed = "ab"`, `words = ["ad","bd","aaab","baa","badab"]` → only `
 
 ## Complexity
 
-- **Time:** **O(a + L)**, where `a` is the length of `allowed` and `L` is the total number of letters in all words.
-- **Space:** **O(k)**, where k is the longest word (`[...word]` makes a temporary array). The set holds at most 26 letters.
+- **Time: O(a + L)**, because building the set reads the a allowed letters, then each of the L letters in all words is looked up once in constant time.
+- **Space: O(k)**, because `[...word]` copies one word at a time (k = longest word); the set has at most 26 letters.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

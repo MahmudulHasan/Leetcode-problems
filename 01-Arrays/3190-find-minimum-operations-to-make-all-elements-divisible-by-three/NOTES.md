@@ -14,8 +14,10 @@ Example: `[1,2,3,4]` → 1, 2 and 4 each need one step → 3.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because each number gets a fixed amount of work.
+- **Space: O(1)**, because only a counter and a temporary remainder.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

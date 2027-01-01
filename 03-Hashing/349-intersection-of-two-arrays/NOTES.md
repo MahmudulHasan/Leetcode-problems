@@ -14,8 +14,10 @@ Example: `[1,2,2,1]` and `[2,2]` → `[2]`.
 
 ## Complexity
 
-- **Time:** **O(n + m)**.
-- **Space:** **O(n + m)**.
+- **Time: O(n + m)**, because building a set, filtering and de-duplicating each touch every element once, and set lookups are constant on average.
+- **Space: O(n + m)**, because the sets and arrays can hold all the input values.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

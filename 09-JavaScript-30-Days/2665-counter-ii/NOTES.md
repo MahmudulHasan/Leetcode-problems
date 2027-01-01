@@ -15,8 +15,10 @@ Example: init 5 → increment 6, reset 5, decrement 4.
 
 ## Complexity
 
-- **Time:** **O(1)** per call.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because every method does a single update.
+- **Space: O(1)**, because only `init` and the current value are remembered.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

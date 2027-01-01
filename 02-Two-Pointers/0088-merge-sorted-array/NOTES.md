@@ -14,8 +14,10 @@ Example: `nums1=[1,2,3,0,0,0]`, `nums2=[2,5,6]` → writes 6, 5, 3, 2, 2 → `[1
 
 ## Complexity
 
-- **Time:** **O(m + n)**.
-- **Space:** **O(1)**.
+- **Time: O(m + n)**, because every step writes one value at the back, and there are m+n slots.
+- **Space: O(1)**, because `nums1` already has room, so no new array is made.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

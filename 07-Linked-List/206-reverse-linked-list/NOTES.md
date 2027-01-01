@@ -17,8 +17,10 @@ Example: `1→2→3` → `3→2→1`.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because each node is visited once.
+- **Space: O(1)**, because three pointers only.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

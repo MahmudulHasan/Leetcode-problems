@@ -14,8 +14,10 @@ Example: `[1,2]` and `[3,4]` → `[1,2,3,4]` → (2+3)/2 = 2.5.
 
 ## Complexity
 
-- **Time:** **O((m+n) log(m+n))**.
-- **Space:** **O(m+n)**.
+- **Time: O((m+n) log(m+n))**, because the arrays are joined (m+n) and then sorted, which is the slowest part.
+- **Space: O(m + n)**, because a new array holds all values from both inputs.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

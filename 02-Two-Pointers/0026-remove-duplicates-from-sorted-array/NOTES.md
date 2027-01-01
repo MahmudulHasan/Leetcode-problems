@@ -14,8 +14,10 @@ Example: `[1,1,2,2,3]` → front becomes `[1,2,3]`, returns 3.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**: done in place.
+- **Time: O(n)**, because `i` moves through the array once.
+- **Space: O(1)**, because values are moved inside the same array; only `i` and `k` are added.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

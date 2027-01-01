@@ -13,8 +13,10 @@ Example: `["--X","X++","X++"]` → -1, 0, 1 → answer 1.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because each of the n operations is checked once.
+- **Space: O(1)**, because only the number `value` is stored.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

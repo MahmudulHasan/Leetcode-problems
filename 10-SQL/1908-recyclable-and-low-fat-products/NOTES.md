@@ -11,8 +11,10 @@ Return the products that are both low fat and recyclable.
 
 ## Complexity
 
-- **Time:** **O(n)** without an index.
-- **Space:** **O(1)** extra, apart from the result.
+- **Time: O(n)**, because without an index each row is checked once.
+- **Space: O(1)**, because no extra data is kept apart from the result.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

@@ -16,8 +16,10 @@ Example: `1→2→4` and `1→3→4` → `1→1→2→3→4→4`.
 
 ## Complexity
 
-- **Time:** **O(n + m)**.
-- **Space:** **O(1)**: existing nodes are relinked, not copied.
+- **Time: O(n + m)**, because every loop step attaches one node, and there are n+m nodes.
+- **Space: O(1)**, because existing nodes are re-linked; only one dummy node is created.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

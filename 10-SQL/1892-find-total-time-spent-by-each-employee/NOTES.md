@@ -20,8 +20,10 @@ GROUP BY event_day, emp_id;
 
 ## Complexity
 
-- **Time:** About **O(n log n)** for grouping n rows (less if an index already has them in order).
-- **Space:** Up to **O(n)**.
+- **Time: O(n log n)**, because the n rows are grouped, usually by sorting; with a suitable index it can be O(n).
+- **Space: O(n)**, because working memory for grouping.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

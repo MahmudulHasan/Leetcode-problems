@@ -13,8 +13,10 @@ Example: `s="abc"`, `t="bac"` → b moved 1, a moved 1, c moved 0 → 2.
 
 ## Complexity
 
-- **Time:** **O(n²)**, since `indexOf` scans `s` each time. With at most 26 letters this is tiny.
-- **Space:** **O(1)**.
+- **Time: O(n²)**, because for each of the n letters, `indexOf` may scan all of `s`.
+- **Space: O(1)**, because only a running sum (single characters are constant size).
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

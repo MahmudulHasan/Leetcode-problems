@@ -14,8 +14,10 @@ Example: 1 big space → the first `addCar(1)` is true, the second is false.
 
 ## Complexity
 
-- **Time:** **O(1)** for each call.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because each `addCar` does one decrease and one comparison.
+- **Space: O(1)**, because three counters, however many cars arrive.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

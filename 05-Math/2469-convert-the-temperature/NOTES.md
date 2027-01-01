@@ -13,8 +13,10 @@ Example: `36.5` → `[309.65, 97.7]`.
 
 ## Complexity
 
-- **Time:** **O(1)**.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because two calculations, whatever the input.
+- **Space: O(1)**, because an array of exactly two numbers.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

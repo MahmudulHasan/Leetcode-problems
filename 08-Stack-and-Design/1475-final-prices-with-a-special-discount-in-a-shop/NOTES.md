@@ -16,8 +16,10 @@ Example: `[8,4,6,2,3]` → `[4,2,4,2,3]`.
 
 ## Complexity
 
-- **Time:** **O(n²)** in the worst case (for example, prices that keep increasing).
-- **Space:** **O(n)** for the result.
+- **Time: O(n²)**, because for each item the inner loop may scan all later items.
+- **Space: O(n)**, because `finalArr` holds one price per item.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

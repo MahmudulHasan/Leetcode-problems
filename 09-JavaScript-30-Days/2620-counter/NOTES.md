@@ -14,8 +14,10 @@ Example: `createCounter(10)` → 10, 11, 12.
 
 ## Complexity
 
-- **Time:** **O(1)** per call.
-- **Space:** **O(1)** per counter.
+- **Time: O(1)**, because each call returns and increases one number.
+- **Space: O(1)**, because each counter keeps only `n`.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

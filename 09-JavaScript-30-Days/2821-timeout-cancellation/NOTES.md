@@ -12,8 +12,10 @@ Run a function after `t` milliseconds, and give the caller a way to cancel it be
 
 ## Complexity
 
-- **Time:** **O(1)** to schedule and to cancel (not counting what `fn` does).
-- **Space:** **O(k)** for k arguments held until the timer fires.
+- **Time: O(1)**, because setting and clearing a timer are single operations (the work inside `fn` is not counted).
+- **Space: O(k)**, because the k arguments are kept until the timer fires or is cancelled.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

@@ -14,8 +14,10 @@ Example: `["abba","baba","bbaa","cd","cd"]` → `["abba","cd"]`.
 
 ## Complexity
 
-- **Time:** **O(n × L log L)** for n words of length up to L.
-- **Space:** **O(n + L)** for the result and the temporary sorted copies.
+- **Time: O(n × L log L)**, because each of the n words is compared by sorting two words of length up to L.
+- **Space: O(n + L)**, because up to n words in the result, plus temporary sorted copies of length L.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

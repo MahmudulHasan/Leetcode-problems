@@ -14,8 +14,10 @@ Example: `[1,2,3,4]`, sum function, init 0 → 1, 3, 6, 10.
 
 ## Complexity
 
-- **Time:** **O(n)** calls to `fn`.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because `fn` is called once per element.
+- **Space: O(1)**, because one accumulated value.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

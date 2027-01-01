@@ -13,8 +13,10 @@ Example: `"1.1.1.1"` → `"1[.]1[.]1[.]1"`.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(n)** for the new string.
+- **Time: O(n)**, because one step per character.
+- **Space: O(n)**, because the new string is a little longer than the input, but still proportional to it.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

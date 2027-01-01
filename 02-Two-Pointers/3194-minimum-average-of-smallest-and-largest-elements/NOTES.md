@@ -16,8 +16,10 @@ Example: `[7,8,3,4,15,13,4,1]` → averages 8, 8, 8.5, 5.5 in that loop order �
 
 ## Complexity
 
-- **Time:** **O(n²)** in the worst case: `shift()` moves all remaining elements each time. The two sorts are only O(n log n).
-- **Space:** **O(n)** for the averages.
+- **Time: O(n²)**, because the loop runs n/2 times and each `shift()` can move all remaining elements; sorting costs only O(n log n).
+- **Space: O(n)**, because `averages` holds n/2 numbers.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

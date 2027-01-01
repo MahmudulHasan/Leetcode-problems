@@ -14,8 +14,10 @@ Example: `234` → 24 - 9 = 15.
 
 ## Complexity
 
-- **Time:** **O(d)**, where d is the number of digits.
-- **Space:** **O(d)** for the digit arrays.
+- **Time: O(d)**, because the d digits are multiplied once and added once.
+- **Space: O(d)**, because the digit arrays created by `split`.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

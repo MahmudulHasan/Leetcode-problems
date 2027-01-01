@@ -16,8 +16,10 @@ Example: `[1,3,5,6]`, target 2 → mid is index 1 (3), go left; mid is index 0 (
 
 ## Complexity
 
-- **Time:** **O(log n)**.
-- **Space:** **O(1)**.
+- **Time: O(log n)**, because each step throws away half of the remaining range: 1,000,000 items need only about 20 steps.
+- **Space: O(1)**, because only `left`, `right` and `mid`.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

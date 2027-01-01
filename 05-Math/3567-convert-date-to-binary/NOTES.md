@@ -14,8 +14,10 @@ Example: `"2080-02-29"` → `"100000100000-10-11101"`.
 
 ## Complexity
 
-- **Time:** **O(1)**: the date always has 10 characters.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because a date is always 10 characters, so there is a fixed amount of work.
+- **Space: O(1)**, because a fixed small number of strings.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

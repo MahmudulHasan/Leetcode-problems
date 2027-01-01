@@ -14,8 +14,10 @@ Example: `n=10`, `m=3` → 37 - 18 = 19.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because the loop runs from 1 to n.
+- **Space: O(1)**, because two running sums.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

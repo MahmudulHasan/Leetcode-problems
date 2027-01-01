@@ -13,8 +13,10 @@ Example: `["alice and bob", "this is great thanks"]` → 3 and 4 → 4.
 
 ## Complexity
 
-- **Time:** **O(S)**, where S is the total number of characters.
-- **Space:** **O(L)** for the split array of the longest sentence.
+- **Time: O(S)**, because splitting reads every character of every sentence once (S = total characters).
+- **Space: O(L)**, because the split array for one sentence at a time (L = longest sentence).
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

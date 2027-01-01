@@ -12,8 +12,10 @@ For each date and car make, count the different leads and the different partners
 
 ## Complexity
 
-- **Time:** About **O(n log n)**: rows must be grouped and de-duplicated. The real cost depends on the database's plan and indexes.
-- **Space:** Up to **O(n)** for grouping.
+- **Time: O(n log n)**, because rows are grouped and duplicates removed, which databases usually do by sorting or hashing (hashing can be near O(n)).
+- **Space: O(n)**, because the database may hold all rows while grouping.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

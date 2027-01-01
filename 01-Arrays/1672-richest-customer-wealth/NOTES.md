@@ -14,8 +14,10 @@ Example: `[[1,2,3],[3,2,1]]` → totals 6 and 6 → answer 6.
 
 ## Complexity
 
-- **Time:** **O(m × n)** for m customers and n banks. Every number must be read once.
-- **Space:** **O(1)**.
+- **Time: O(m × n)**, because for each of m customers the inner loop reads all n bank balances.
+- **Space: O(1)**, because only two running totals are kept, however large the grid is.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

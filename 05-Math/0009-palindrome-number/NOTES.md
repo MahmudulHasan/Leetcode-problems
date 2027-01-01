@@ -13,8 +13,10 @@ Example: `121` → `"121"` → true. `-121` → reversed is `"121-"` → false.
 
 ## Complexity
 
-- **Time:** **O(d)**, where d is the number of digits (about log₁₀ x).
-- **Space:** **O(d)**.
+- **Time: O(d)**, because converting, splitting, reversing and joining each handle the d digits once.
+- **Space: O(d)**, because the strings and array hold d characters.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

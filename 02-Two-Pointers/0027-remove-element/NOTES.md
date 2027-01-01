@@ -14,8 +14,10 @@ Example: `[3,2,2,3]`, `val = 3` → front becomes `[2,2]`, returns 2.
 
 ## Complexity
 
-- **Time:** **O(n)**.
-- **Space:** **O(1)**.
+- **Time: O(n)**, because `i` moves through the array once.
+- **Space: O(1)**, because the same array is reused.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

@@ -16,8 +16,10 @@ Example: promises of 2 and 2 → 4.
 
 ## Complexity
 
-- **Time:** **O(1)** work. The waiting time is that of the slower promise.
-- **Space:** **O(1)**.
+- **Time: O(1)**, because only one addition; waiting time is not counted, and equals the slower promise.
+- **Space: O(1)**, because two numbers.
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 

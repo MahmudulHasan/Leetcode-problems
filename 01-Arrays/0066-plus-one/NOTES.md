@@ -16,8 +16,10 @@ Example: `[9,9]` → both become 0, then add 1 in front → `[1,0,0]`.
 
 ## Complexity
 
-- **Time:** **O(n)** in the worst case (all 9s). Usually it returns after the first digit.
-- **Space:** **O(1)** extra, except the all-9s case, which creates a new array of size n+1: **O(n)**.
+- **Time: O(n)**, because in the worst case (all 9s) the loop visits every one of the n digits; otherwise it stops early.
+- **Space: O(n)**, because only the all-9s case builds a new array of n+1 digits; every other case changes the input and uses O(1).
+
+[What does Big-O mean?](../../COMPLEXITY.md)
 
 ## What can be better
 
